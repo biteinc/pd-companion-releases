@@ -6,6 +6,14 @@
         <description>PD Slack Reader update feed</description>
         <language>en</language>
         <item>
+            <title>Version 8.14.0</title>
+            <sparkle:version>189</sparkle:version>
+            <sparkle:shortVersionString>8.14.0</sparkle:shortVersionString>
+            <description><![CDATA[<h2>What’s new</h2><ul><li>Tin Man can now flag serious, widespread outages for Engineering while continuing to keep Ops informed.</li><li>Engineering alerts can notify the engineer currently on call. Related findings stay in one conversation, with one initial notification to reduce interruptions.</li><li>Engineering drafts and delivery status appear below Ops notifications in the app and the macOS, iOS, and Android viewers.</li></ul>]]></description>
+            <pubDate>Sat, 28 Nov 2026 19:16:20 -0500</pubDate>
+            <enclosure url="https://github.com/biteinc/pd-companion-releases/releases/download/v8.14.0/PDSlackReader-v8.14.0.dmg" sparkle:edSignature="jvTZ4P+cwDJLvJgWg86BF44uBH4OWwMS6EBu5Z6qpZ/LZUUaNLcb4oF/p/fHn/SWZy8XIc7WTd4YLI6U9qqZCg==" length="4677413" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 8.13.2</title>
             <sparkle:version>188</sparkle:version>
             <sparkle:shortVersionString>8.13.2</sparkle:shortVersionString>
