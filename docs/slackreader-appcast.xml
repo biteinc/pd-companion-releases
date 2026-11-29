@@ -6,6 +6,14 @@
         <description>PD Slack Reader update feed</description>
         <language>en</language>
         <item>
+            <title>Version 8.14.2</title>
+            <sparkle:version>191</sparkle:version>
+            <sparkle:shortVersionString>8.14.2</sparkle:shortVersionString>
+            <description><![CDATA[<p>Maintenance release.</p>]]></description>
+            <pubDate>Sun, 29 Nov 2026 14:50:37 -0500</pubDate>
+            <enclosure url="https://github.com/biteinc/pd-companion-releases/releases/download/v8.14.2/PDSlackReader-v8.14.2.dmg" sparkle:edSignature="cTOZR02jn4VTkr446AZyQ1j2b1eqOxFBw5N2+syE+ZV1gzrOrZNyMnYf0UNImPTD1cGBbDrc1tARu01BVsJBAA==" length="4677540" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 8.14.1</title>
             <sparkle:version>190</sparkle:version>
             <sparkle:shortVersionString>8.14.1</sparkle:shortVersionString>
