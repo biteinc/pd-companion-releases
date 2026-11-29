@@ -6,6 +6,14 @@
         <description>PD Companion update feed</description>
         <language>en</language>
         <item>
+            <title>Version 8.14.1</title>
+            <sparkle:version>207</sparkle:version>
+            <sparkle:shortVersionString>8.14.1</sparkle:shortVersionString>
+            <description><![CDATA[<h2>What’s fixed</h2><ul><li>PD Companion (Mac): Engineering alert settings now sit below Notify Ops auto-send in Slack settings.</li><li>PD Companion (Mac): Fixed cramped channel-link and alert-grouping fields, and removed the setup warning shown before you try to enable alerts.</li></ul>]]></description>
+            <pubDate>Sat, 28 Nov 2026 22:49:26 -0500</pubDate>
+            <enclosure url="https://github.com/biteinc/pd-companion-releases/releases/download/v8.14.1/PDCompanion-v8.14.1.dmg" sparkle:edSignature="HFcAwb8T4ADOEVE1Is+unx2YK59BsqGdAluhC2lmmJuYKhdWmDMY7wCJvHLmRnH8/97wSFuOyGp4r8qW00yyAA==" length="61756422" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 8.14.0</title>
             <sparkle:version>206</sparkle:version>
             <sparkle:shortVersionString>8.14.0</sparkle:shortVersionString>
