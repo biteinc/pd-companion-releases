@@ -6,6 +6,14 @@
         <description>PD Companion update feed</description>
         <language>en</language>
         <item>
+            <title>Version 8.14.4</title>
+            <sparkle:version>210</sparkle:version>
+            <sparkle:shortVersionString>8.14.4</sparkle:shortVersionString>
+            <description><![CDATA[<p>Tin Man now warns once when an AI session runs longer than 30 minutes. Previously, the warning appeared after 15 minutes.</p>]]></description>
+            <pubDate>Thu, 03 Dec 2026 15:07:06 -0500</pubDate>
+            <enclosure url="https://github.com/biteinc/pd-companion-releases/releases/download/v8.14.4/PDCompanion-v8.14.4.dmg" sparkle:edSignature="27wU1lNPGyzHzlwDllEas6zoJZHGJI9xF65eY/Tm9uGmoCVjkPuI+uCuqZaLH5vE+kvf0NkixJGQ/MdaamreCQ==" length="61758638" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 8.14.3</title>
             <sparkle:version>209</sparkle:version>
             <sparkle:shortVersionString>8.14.3</sparkle:shortVersionString>
