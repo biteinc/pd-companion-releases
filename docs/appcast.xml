@@ -6,6 +6,14 @@
         <description>PD Companion update feed</description>
         <language>en</language>
         <item>
+            <title>Version 8.14.3</title>
+            <sparkle:version>209</sparkle:version>
+            <sparkle:shortVersionString>8.14.3</sparkle:shortVersionString>
+            <description><![CDATA[<p>Maintenance update for the Mac app.</p>]]></description>
+            <pubDate>Thu, 03 Dec 2026 14:26:26 -0500</pubDate>
+            <enclosure url="https://github.com/biteinc/pd-companion-releases/releases/download/v8.14.3/PDCompanion-v8.14.3.dmg" sparkle:edSignature="KazlFOs/VBN8K9ia2pSS7K4GUOKcJp/plCo8ZfGMYGwmspuXhZDLiMjSXwwGUX/V0FrLYggq8d98Fsgr45ocDw==" length="61757451" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 8.14.2</title>
             <sparkle:version>208</sparkle:version>
             <sparkle:shortVersionString>8.14.2</sparkle:shortVersionString>
