@@ -6,6 +6,14 @@
         <description>PD Companion update feed</description>
         <language>en</language>
         <item>
+            <title>Version 8.15.1</title>
+            <sparkle:version>212</sparkle:version>
+            <sparkle:shortVersionString>8.15.1</sparkle:shortVersionString>
+            <description><![CDATA[<p>Existing incident alerts can now offer an Acknowledge button in PD Slack Reader.</p>]]></description>
+            <pubDate>Sat, 05 Dec 2026 15:11:37 -0500</pubDate>
+            <enclosure url="https://github.com/biteinc/pd-companion-releases/releases/download/v8.15.1/PDCompanion-v8.15.1.dmg" sparkle:edSignature="ZGSswKqP0Mo/BbNZCuuebvNElUgXWCrxuqLXmYZO7OCs9HSr0+1zxC/FrAg/H5lvPIbVcUFE6Kxm+UV7nHH8Cw==" length="61781950" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 8.15.0</title>
             <sparkle:version>211</sparkle:version>
             <sparkle:shortVersionString>8.15.0</sparkle:shortVersionString>
