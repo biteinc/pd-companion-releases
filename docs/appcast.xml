@@ -6,6 +6,14 @@
         <description>PD Companion update feed</description>
         <language>en</language>
         <item>
+            <title>Version 8.15.0</title>
+            <sparkle:version>211</sparkle:version>
+            <sparkle:shortVersionString>8.15.0</sparkle:shortVersionString>
+            <description><![CDATA[<p>Tin Man now finishes incident acknowledgements one at a time, even after you close the reader.</p>]]></description>
+            <pubDate>Sat, 05 Dec 2026 14:08:02 -0500</pubDate>
+            <enclosure url="https://github.com/biteinc/pd-companion-releases/releases/download/v8.15.0/PDCompanion-v8.15.0.dmg" sparkle:edSignature="KT2FouH8ewYcar7wkD0E9Rw2um339/o6CEHE9Z207pmnhT1HEB4xmbfbH873LHVcIm0nptTIBGW8HB+CLm3/CQ==" length="61781180" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 8.14.4</title>
             <sparkle:version>210</sparkle:version>
             <sparkle:shortVersionString>8.14.4</sparkle:shortVersionString>

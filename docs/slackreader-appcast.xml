@@ -6,6 +6,14 @@
         <description>PD Slack Reader update feed</description>
         <language>en</language>
         <item>
+            <title>Version 8.15.0</title>
+            <sparkle:version>194</sparkle:version>
+            <sparkle:shortVersionString>8.15.0</sparkle:shortVersionString>
+            <description><![CDATA[<p>Reading an incident keeps its PagerDuty status as it is. Choose Acknowledge unread to acknowledge all unread incidents or just today’s. Open the queue beside the unread count to check progress or retry a failure.</p>]]></description>
+            <pubDate>Sat, 05 Dec 2026 14:08:02 -0500</pubDate>
+            <enclosure url="https://github.com/biteinc/pd-companion-releases/releases/download/v8.15.0/PDSlackReader-v8.15.0.dmg" sparkle:edSignature="uxzJC5tAJbDnu85az0cP8lwA1tCZmRItLWyRS/0x5TREg2s21irmQ+mOQWe/9dvJpoRNqn9fQqMp+vElPvNdBA==" length="4818456" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 8.14.4</title>
             <sparkle:version>193</sparkle:version>
             <sparkle:shortVersionString>8.14.4</sparkle:shortVersionString>
