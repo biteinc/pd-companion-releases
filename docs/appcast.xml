@@ -6,6 +6,14 @@
         <description>PD Companion update feed</description>
         <language>en</language>
         <item>
+            <title>Version 8.15.2</title>
+            <sparkle:version>213</sparkle:version>
+            <sparkle:shortVersionString>8.15.2</sparkle:shortVersionString>
+            <description><![CDATA[<p>Tin Man’s Slack replies now show which AI model answered and how much reasoning effort it used, when available.</p>]]></description>
+            <pubDate>Thu, 17 Dec 2026 12:07:11 -0500</pubDate>
+            <enclosure url="https://github.com/biteinc/pd-companion-releases/releases/download/v8.15.2/PDCompanion-v8.15.2.dmg" sparkle:edSignature="4H2lq3d93E2HlsHP6zAQB7wYv5+ivAXPVJR2WNvk03I6K+5tuMIBfxlOITUoW/et/EbMMnwBxTF66QhhFmqgDw==" length="61923878" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 8.15.1</title>
             <sparkle:version>212</sparkle:version>
             <sparkle:shortVersionString>8.15.1</sparkle:shortVersionString>
