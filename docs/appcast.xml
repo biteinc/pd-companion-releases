@@ -6,6 +6,14 @@
         <description>PD Companion update feed</description>
         <language>en</language>
         <item>
+            <title>Version 8.15.3</title>
+            <sparkle:version>214</sparkle:version>
+            <sparkle:shortVersionString>8.15.3</sparkle:shortVersionString>
+            <description><![CDATA[<p>Fixed an issue where Tin Man’s Slack replies using Codex did not show the AI model and reasoning effort in the footer.</p>]]></description>
+            <pubDate>Sun, 20 Dec 2026 14:25:19 -0500</pubDate>
+            <enclosure url="https://github.com/biteinc/pd-companion-releases/releases/download/v8.15.3/PDCompanion-v8.15.3.dmg" sparkle:edSignature="qKk5VBE6M6LXuPOlgfesqQei8cpTxAMwA0QebceTtAOqyxM83EH2ldv6Bi33VXHPZddK12koZxUZB1vMvJBoCg==" length="62034588" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 8.15.2</title>
             <sparkle:version>213</sparkle:version>
             <sparkle:shortVersionString>8.15.2</sparkle:shortVersionString>
