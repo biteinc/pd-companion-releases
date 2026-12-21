@@ -6,6 +6,14 @@
         <description>PD Companion update feed</description>
         <language>en</language>
         <item>
+            <title>Version 8.15.5</title>
+            <sparkle:version>216</sparkle:version>
+            <sparkle:shortVersionString>8.15.5</sparkle:shortVersionString>
+            <description><![CDATA[<p>Moving Tin Man to another Mac with a settings backup now keeps notifications and GitHub access working.</p>]]></description>
+            <pubDate>Mon, 21 Dec 2026 17:38:41 -0500</pubDate>
+            <enclosure url="https://github.com/biteinc/pd-companion-releases/releases/download/v8.15.5/PDCompanion-v8.15.5.dmg" sparkle:edSignature="zhQxKQO16W8Zz+AdGtXtrGPexpVJHB/bC6EB259XX1XUFSxbkKbjZwIrnia3btW7xLRJq02lRZw2hrRhmXBACw==" length="62910409" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 8.15.4</title>
             <sparkle:version>215</sparkle:version>
             <sparkle:shortVersionString>8.15.4</sparkle:shortVersionString>
