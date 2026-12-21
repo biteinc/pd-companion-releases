@@ -6,6 +6,14 @@
         <description>PD Companion update feed</description>
         <language>en</language>
         <item>
+            <title>Version 8.15.4</title>
+            <sparkle:version>215</sparkle:version>
+            <sparkle:shortVersionString>8.15.4</sparkle:shortVersionString>
+            <description><![CDATA[<p>Long Tin Man answers now show in full in the Zendesk sidebar, and notifications to PD Slack Reader are more secure.</p>]]></description>
+            <pubDate>Mon, 21 Dec 2026 16:35:09 -0500</pubDate>
+            <enclosure url="https://github.com/biteinc/pd-companion-releases/releases/download/v8.15.4/PDCompanion-v8.15.4.dmg" sparkle:edSignature="EziyWxZ8b5CMLZNJjNFID+RS1zmi5O7EvOa36Pz7C/g1+M+AUWB+6d5d0mgNVI9uAu1dXPtG1sPWO4cuQW8HCw==" length="62570699" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 8.15.3</title>
             <sparkle:version>214</sparkle:version>
             <sparkle:shortVersionString>8.15.3</sparkle:shortVersionString>
