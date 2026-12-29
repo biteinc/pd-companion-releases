@@ -6,6 +6,14 @@
         <description>PD Companion update feed</description>
         <language>en</language>
         <item>
+            <title>Version 8.15.6</title>
+            <sparkle:version>217</sparkle:version>
+            <sparkle:shortVersionString>8.15.6</sparkle:shortVersionString>
+            <description><![CDATA[<p>Zendesk auto-tickets for multi-location alerts now fill in the Customer and Site fields, and missing Customer / Site records get a clearer warning.</p>]]></description>
+            <pubDate>Tue, 29 Dec 2026 00:03:45 -0500</pubDate>
+            <enclosure url="https://github.com/biteinc/pd-companion-releases/releases/download/v8.15.6/PDCompanion-v8.15.6.dmg" sparkle:edSignature="Z5D6XEBolLNQPvAQDT17tEwZ4Y6gdGA5Nl96qwrl+hZdhhwR+YIbBQVGTi2POnoNmBIx74PyfZdkfGvyFJHrDg==" length="62342746" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 8.15.5</title>
             <sparkle:version>216</sparkle:version>
             <sparkle:shortVersionString>8.15.5</sparkle:shortVersionString>
