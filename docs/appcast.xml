@@ -6,6 +6,14 @@
         <description>PD Companion update feed</description>
         <language>en</language>
         <item>
+            <title>Version 8.15.7</title>
+            <sparkle:version>218</sparkle:version>
+            <sparkle:shortVersionString>8.15.7</sparkle:shortVersionString>
+            <description><![CDATA[<p>Tin Man now investigates PagerDuty alerts from Grafana, MongoDB Atlas, Sentry, Cronitor, and other sources without a System Health link, marks non-production MongoDB Atlas alerts as Can ignore automatically, and checks its Grafana and Sentry sign-ins hourly.</p>]]></description>
+            <pubDate>Wed, 30 Dec 2026 13:04:37 -0500</pubDate>
+            <enclosure url="https://github.com/biteinc/pd-companion-releases/releases/download/v8.15.7/PDCompanion-v8.15.7.dmg" sparkle:edSignature="OoKd3z424/NMMJbpzbtc179NRsyjgMCAJQNSQSyPYR0gN7BjbZvRXjh5KYDNEi/yaPukEHp2c2C4AlJJQEtnDg==" length="62060280" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 8.15.6</title>
             <sparkle:version>217</sparkle:version>
             <sparkle:shortVersionString>8.15.6</sparkle:shortVersionString>

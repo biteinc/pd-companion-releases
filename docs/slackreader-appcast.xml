@@ -6,6 +6,14 @@
         <description>PD Slack Reader update feed</description>
         <language>en</language>
         <item>
+            <title>Version 8.15.7</title>
+            <sparkle:version>201</sparkle:version>
+            <sparkle:shortVersionString>8.15.7</sparkle:shortVersionString>
+            <description><![CDATA[<p>Alerts from Grafana, Sentry, Cronitor, and other non-System-Health sources now show the matching source link button in PD Slack Reader.</p>]]></description>
+            <pubDate>Wed, 30 Dec 2026 13:04:37 -0500</pubDate>
+            <enclosure url="https://github.com/biteinc/pd-companion-releases/releases/download/v8.15.7/PDSlackReader-v8.15.7.dmg" sparkle:edSignature="As36vNs+xB5ysxcd+Rd6aT9sWunMgTYADhLB8C7dZdKwtrXa3uz/wOeg9owC5KQkTeVSB3/KMBqzjrdnLbG/AQ==" length="4885042" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 8.15.6</title>
             <sparkle:version>200</sparkle:version>
             <sparkle:shortVersionString>8.15.6</sparkle:shortVersionString>
