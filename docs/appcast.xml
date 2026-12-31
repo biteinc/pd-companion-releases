@@ -6,6 +6,14 @@
         <description>PD Companion update feed</description>
         <language>en</language>
         <item>
+            <title>Version 8.16.0</title>
+            <sparkle:version>219</sparkle:version>
+            <sparkle:shortVersionString>8.16.0</sparkle:shortVersionString>
+            <description><![CDATA[<p>Several alerts can be acknowledged at the same time, on-call mode decides which notifications each device gets, and a failed acknowledgement is reported to the person who pressed.</p>]]></description>
+            <pubDate>Thu, 31 Dec 2026 15:59:47 -0500</pubDate>
+            <enclosure url="https://github.com/biteinc/pd-companion-releases/releases/download/v8.16.0/PDCompanion-v8.16.0.dmg" sparkle:edSignature="9yHarlEHIUJWOv/5qVLQuuxNiqTZUpwg1ZdML4xBnjf9t6xAmChGXPdiHaGjANTzIF++Cdl+/g4Etoh+nymVAQ==" length="62296801" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 8.15.7</title>
             <sparkle:version>218</sparkle:version>
             <sparkle:shortVersionString>8.15.7</sparkle:shortVersionString>
