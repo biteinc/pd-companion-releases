@@ -6,6 +6,14 @@
         <description>PD Slack Reader update feed</description>
         <language>en</language>
         <item>
+            <title>Version 8.16.0</title>
+            <sparkle:version>202</sparkle:version>
+            <sparkle:shortVersionString>8.16.0</sparkle:shortVersionString>
+            <description><![CDATA[<p>A completely new look, in light and dark.</p><ul><li>Acknowledge alerts right from the list, or many at once with Batch acknowledge.</li><li>On-call mode: while you’re on call, a notification for every new alert and again when its report is ready. Otherwise alerts stay quiet.</li><li>A notification if one of your acknowledgements fails.</li><li>Alerts older than two days move to the archive and leave your Mac after a week.</li></ul>]]></description>
+            <pubDate>Thu, 31 Dec 2026 15:59:47 -0500</pubDate>
+            <enclosure url="https://github.com/biteinc/pd-companion-releases/releases/download/v8.16.0/PDSlackReader-v8.16.0.dmg" sparkle:edSignature="AF+6jOPkfsCklcS8a1QxwthKqSWshAmMpc3jr7z92SXZ4VyWaj0RIowo0GldB0wLMtMIiaoE3pKw+CMx9f0uDg==" length="7120640" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 8.15.7</title>
             <sparkle:version>201</sparkle:version>
             <sparkle:shortVersionString>8.15.7</sparkle:shortVersionString>
