@@ -6,6 +6,14 @@
         <description>PD Companion update feed</description>
         <language>en</language>
         <item>
+            <title>Version 8.16.1</title>
+            <sparkle:version>220</sparkle:version>
+            <sparkle:shortVersionString>8.16.1</sparkle:shortVersionString>
+            <description><![CDATA[<p>PD Slack Reader for Android now gets notifications for new alerts, finished reports and failed acknowledgements.</p>]]></description>
+            <pubDate>Sat, 02 Jan 2027 10:49:34 -0500</pubDate>
+            <enclosure url="https://github.com/biteinc/pd-companion-releases/releases/download/v8.16.1/PDCompanion-v8.16.1.dmg" sparkle:edSignature="3xB1y2yfZY09DyKRBxEtBG84bzzFoXG6VOH67O0X1DtMILrf6zyjH91XlFYgkV4FsU9ynDhJv2M7akcas8+mCg==" length="62347336" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 8.16.0</title>
             <sparkle:version>219</sparkle:version>
             <sparkle:shortVersionString>8.16.0</sparkle:shortVersionString>
